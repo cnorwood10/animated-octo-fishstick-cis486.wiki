@@ -18,4 +18,6 @@
 <summary>Jackson Thompson</summary>
 
 + Enneagram Type 8: The Challenger
+
++ [Jackson's Homepage](https://github.com/jthompson4)
 </details>
