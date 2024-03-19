@@ -4,5 +4,5 @@
 
 + Enneagram Type 6: Loyalist
 
-+ (https://github.com/cnorwood10 "Colby's Homepage")
++ [Colby's Homepage](https://github.com/cnorwood10)
 </details>
