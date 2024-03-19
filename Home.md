@@ -1,1 +1,2 @@
-Welcome to the animated-octo-fishstick-cis486 wiki!
+<h1>Welcome to the wiki! </h1>
+
