@@ -8,6 +8,10 @@
 
 <details open>
 <summary>Jacob Rast</summary>
+
++ Enneagram Type 2: The Giver
+
++ [Jacob's Homepage](https://github.com/Rastifer)
 </details>
 
 <details open>
