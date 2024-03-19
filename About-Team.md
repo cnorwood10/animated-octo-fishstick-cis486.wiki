@@ -12,6 +12,7 @@
 
 <details open>
 <summary>Jackson Thompson</summary>
+```
 + Enneagram Type 8: The Challenger
-+ Enneagram Type 6: Loyalist
+
 </details>
