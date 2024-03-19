@@ -12,5 +12,6 @@
 
 <details open>
 <summary>Jackson Thompson</summary>
+
 + Enneagram Type 8: The Challenger
 </details>
