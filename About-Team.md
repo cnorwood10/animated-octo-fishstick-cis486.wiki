@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Colby Norwood</summary>
 <br>
 
