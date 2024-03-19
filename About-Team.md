@@ -15,4 +15,6 @@
 ```
 + Enneagram Type 8: The Challenger
 
+```
+
 </details>
