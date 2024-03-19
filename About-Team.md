@@ -19,5 +19,5 @@
 
 + Enneagram Type 8: The Challenger
 
-+ [Jackson's Homepage](https://github.com/jthompson4)
++ [Jackson's Homepage](https://github.com/jacksonthompson1)
 </details>
