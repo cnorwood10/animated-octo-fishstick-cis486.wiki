@@ -13,6 +13,10 @@
 
 + This means that I am always willing to help my teammates
 
++ Some of my skills include active listening, being patient, being a quick learner, and being a hard worker
+
++ Some of my interest include reading, spending time with my wife and dog, and playing video games
+
 + [Jacob's Homepage](https://github.com/Rastifer)
 </details>
 
