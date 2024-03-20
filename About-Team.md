@@ -11,6 +11,8 @@
 
 + Enneagram Type 2: The Giver
 
++ This means that I am always willing to help my teammates
+
 + [Jacob's Homepage](https://github.com/Rastifer)
 </details>
 
