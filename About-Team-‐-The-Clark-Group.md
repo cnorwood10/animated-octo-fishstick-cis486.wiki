@@ -32,5 +32,11 @@
 
 + Enneagram Type 8: The Challenger
 
++ I am always willing to try and provide new and innovative ideas.
+
++ Some of my skills include problem solving, listening, and not giving up.
+
++ My interests include reading, gaming, and spending time with my girlfriend and our cat!
+
 + [Jackson's Homepage](https://github.com/jacksonthompson1)
 </details>
