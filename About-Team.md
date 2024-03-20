@@ -3,7 +3,14 @@
 
 + Enneagram Type 6: Loyalist
 
++ This means I am reliable
+
++ Some of my skills include working hard and finding solutions to problems
+
++ Some of my interests include being outdoors and spending time with family
+
 + [Colby's Homepage](https://github.com/cnorwood10)
+
 </details>
 
 <details open>
