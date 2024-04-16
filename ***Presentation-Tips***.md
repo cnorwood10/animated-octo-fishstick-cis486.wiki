@@ -12,7 +12,7 @@ Maybe show how the hashing pwd works and how it's shown in the database???
 > Sprint 99 (Future plans)
 
 
-sprint review (jackson, colby, jacob)
+sprint review 2.03(jackson, colby, jacob)
 showoff session timeout
 fix one page mobile view
 screenshot of password in mongo(show the hash)
