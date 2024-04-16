@@ -10,3 +10,11 @@ I want to do so and so, and this is how I do it, and this is why what we made is
 Maybe show how the hashing pwd works and how it's shown in the database???
 
 > Sprint 99 (Future plans)
+
+
+sprint review (jackson, colby, jacob)
+showoff session timeout
+fix one page mobile view
+screenshot of password in mongo(show the hash)
+maybe show the data structure with screenshot of mongo
+still improve on the user story
