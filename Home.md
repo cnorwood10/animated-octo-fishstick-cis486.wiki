@@ -11,4 +11,4 @@ Read more about our team in wiki 📖 : [Wiki](https://github.com/cnorwood10/ani
 
 **I want** to easily sign up for a membership online
 
-**So that** so I can conveniently begin fitness journey
+**So that** so I can conveniently begin my fitness journey
